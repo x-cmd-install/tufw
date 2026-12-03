@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1933382,
       "digest": "sha256:f4c1575f4e1170bedb4beed3ab12992dd4dd20bd3d2ab4454a2d614d1329dc4c",
-      "download_count": 28,
+      "download_count": 29,
       "created_at": "2026-11-17T07:58:49Z",
       "updated_at": "2026-11-17T07:58:53Z",
       "browser_download_url": "https://github.com/peltho/tufw/releases/download/v0.3.0-alpha/tufw_0.3.0-alpha_linux_amd64.deb"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1933568,
       "digest": "sha256:1385c053a978e59eec525bbb8a95f37d29619dfb26947ea27f23ce5b3ca93367",
-      "download_count": 83,
+      "download_count": 85,
       "created_at": "2026-11-17T07:58:48Z",
       "updated_at": "2026-11-17T07:58:52Z",
       "browser_download_url": "https://github.com/peltho/tufw/releases/download/v0.3.0-alpha/tufw_0.3.0-alpha_linux_amd64.tar.gz"
