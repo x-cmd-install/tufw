@@ -35,7 +35,7 @@ Total: **2,347** lines of code across **14** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 883 · **Forks**: 26 · **Open issues**: 17 · **Contributors**: 2
+- **Stars**: 882 · **Forks**: 26 · **Open issues**: 17 · **Contributors**: 2
 
 ## Totals (cumulative)
 
@@ -45,12 +45,12 @@ Total: **2,347** lines of code across **14** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 1 | 0 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-08 | 1 | 2 | 0 | 0 | 0 | 2 |
-| 90d | 2026-09-08 | 1 | 2 | 0 | 0 | 0 | 2 |
-| last180d | 2026-06-10 | 1 | 2 | 0 | 0 | 1 | 2 |
-| 360d | 2025-12-12 | 2 | 3 | 0 | 1 | 1 | 4 |
-| last720d | 2024-12-17 | 7 | 5 | 0 | 10 | 3 | 10 |
+| 30d | 2026-11-08 | 1 | 0 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-09 | 1 | 2 | 0 | 0 | 0 | 2 |
+| 90d | 2026-09-09 | 1 | 2 | 0 | 0 | 0 | 2 |
+| last180d | 2026-06-11 | 1 | 2 | 0 | 0 | 1 | 2 |
+| 360d | 2025-12-13 | 2 | 3 | 0 | 1 | 1 | 4 |
+| last720d | 2024-12-18 | 7 | 5 | 0 | 10 | 3 | 10 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for tufw lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T06:06:56Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T09:45:38Z._
