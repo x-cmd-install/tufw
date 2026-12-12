@@ -45,12 +45,12 @@ Total: **2,347** lines of code across **14** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 0 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-12 | 1 | 2 | 0 | 0 | 0 | 2 |
-| 90d | 2026-09-12 | 1 | 2 | 0 | 0 | 0 | 2 |
-| last180d | 2026-06-14 | 1 | 2 | 0 | 0 | 1 | 2 |
-| 360d | 2025-12-16 | 2 | 3 | 0 | 1 | 1 | 4 |
-| last720d | 2024-12-21 | 7 | 5 | 0 | 10 | 3 | 10 |
+| 30d | 2026-11-12 | 1 | 0 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-13 | 1 | 2 | 0 | 0 | 0 | 2 |
+| 90d | 2026-09-13 | 1 | 2 | 0 | 0 | 0 | 2 |
+| last180d | 2026-06-15 | 1 | 2 | 0 | 0 | 1 | 2 |
+| 360d | 2025-12-17 | 2 | 3 | 0 | 1 | 1 | 4 |
+| last720d | 2024-12-22 | 7 | 5 | 0 | 10 | 3 | 10 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for tufw lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T13:38:33Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T13:38:46Z._
